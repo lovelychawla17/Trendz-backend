@@ -6,11 +6,11 @@ require("dotenv").config();
 const app = express();
 app.use(cors({
   origin: [
-    "https://YOUR-SITE.netlify.app",
+    "https://trendz-store.netlify.app",
     "http://localhost:5500"
-  ],
-  credentials: true
+  ]
 }));
+
 
 app.use(express.json());
 
